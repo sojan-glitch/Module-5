@@ -66,7 +66,7 @@ print("Location :", p.getLocation())
 ```
 
 ## Sample Output
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/29ea5d87-9788-4822-b8e8-4c9c95b8b47f" />
+<img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/29ea5d87-9788-4822-b8e8-4c9c95b8b47f" />
 ##result
 ```
 Thus, the Python program to demonstrate multilevel inheritance using Parent, Child, and Grandchild classes was successfully executed.
