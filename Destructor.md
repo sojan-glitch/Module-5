@@ -35,7 +35,7 @@ del obj
 ```
 
 ## 🧪 Output
-<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/f2895c9e-34cf-4382-800b-450e52c817f0" />
+<img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/f2895c9e-34cf-4382-800b-450e52c817f0" />
 
 
 ## Result
